@@ -60,15 +60,19 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('8,806 messages, 830 labeled spam'), findsOneWidget);
-    expect(find.text('August 2026'), findsOneWidget);
     final filter = find.byKey(const ValueKey('sms-research-year'));
     await tester.tap(filter);
     await tester.pumpAndSettle();
     await tester.tap(find.text('2024').last);
     await tester.pumpAndSettle();
 
-    expect(find.text('January 2024'), findsOneWidget);
-    expect(find.text('August 2026'), findsNothing);
+    final material = MaterialLocalizations.of(tester.element(filter));
+    final researchScroll = find.byType(Scrollable).first;
+    for (var month = 1; month <= 12; month++) {
+      final label = material.formatMonthYear(DateTime(2024, month));
+      await tester.scrollUntilVisible(find.text(label), 200, scrollable: researchScroll);
+      expect(find.text(label), findsOneWidget);
+    }
   });
 
   testWidgets('a topic card opens its page, whose Read aloud speaks it in the app language', (tester) async {
@@ -106,6 +110,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Back to Learn'));
     await tester.pumpAndSettle();
+    await scrollTo(tester, find.text('Know the red flags'));
     expect(find.text('Know the red flags'), findsOneWidget);
   });
 
