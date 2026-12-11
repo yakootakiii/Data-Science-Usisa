@@ -52,6 +52,25 @@ void main() {
     });
   }
 
+  testWidgets('SMS research opens from Learn and filters historical monthly counts', (tester) async {
+    await show(tester, const LearnScreen());
+    final card = find.byKey(const ValueKey('learn-card-sms-research'));
+    await scrollTo(tester, card);
+    await tester.tap(card);
+    await tester.pumpAndSettle();
+
+    expect(find.text('8,806 messages, 830 labeled spam'), findsOneWidget);
+    expect(find.text('August 2026'), findsOneWidget);
+    final filter = find.byKey(const ValueKey('sms-research-year'));
+    await tester.tap(filter);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('2024').last);
+    await tester.pumpAndSettle();
+
+    expect(find.text('January 2024'), findsOneWidget);
+    expect(find.text('August 2026'), findsNothing);
+  });
+
   testWidgets('a topic card opens its page, whose Read aloud speaks it in the app language', (tester) async {
     final tts = FakeTts({'en-US', 'tl-PH'});
     await show(tester, LearnScreen(readAloud: ReadAloud(tts)), language: 'fil');

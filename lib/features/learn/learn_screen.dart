@@ -5,6 +5,7 @@ import '../../app/motion.dart';
 import '../../app/read_aloud.dart';
 import '../../app/theme.dart';
 import '../../l10n/app_localizations.dart';
+import 'sms_research_screen.dart';
 
 /// The eight common PH scam topics, in display order. Content lives in the .arb files; sources in SOURCES.md beside this file.
 const learnTopics = ['phishing', 'prize', 'family', 'aid', 'parcel', 'job', 'investment', 'gambling'];
@@ -83,6 +84,18 @@ class LearnScreen extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 32),
+                  Card(
+                    margin: EdgeInsets.zero,
+                    child: ListTile(
+                      key: const ValueKey('learn-card-sms-research'),
+                      leading: const Icon(Icons.bar_chart),
+                      title: Text(l.smsResearchTitle),
+                      subtitle: Text(l.smsResearchTeaser),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => _open(context, const SmsResearchScreen()),
+                    ),
+                  ),
+                  const SizedBox(height: 24),
                   Semantics(header: true, child: Text(l.learnRedFlagsHeading, style: tt.titleLarge)),
                   const SizedBox(height: 14),
                   for (final (i, topic) in learnTopics.indexed)

@@ -159,5 +159,18 @@
   "backToLearn": "Bumalik sa Alamin",
   "learnCalloutTitle": "May duda? Suriin muna.",
   "learnCalloutBody": "Ang sandaling paghinto ay makapagpoprotekta sa iyo at sa mga mahal mo.",
-  "learnCheckButton": "Suriin ang isang mensahe"
+  "learnCheckButton": "Suriin ang isang mensahe",
+  "smsResearchTitle": "Mga natuklasan sa pag-aaral ng SMS",
+  "smsResearchTeaser": "Tingnan ang mga pattern sa koleksiyon ng mga SMS sa Pilipinas.",
+  "smsResearchTotals": "{records} na mensahe, {spam} ang may label na spam",
+  "smsResearchYear": "Taon",
+  "smsResearchMonthly": "Mga mensaheng may label na spam bawat buwan",
+  "smsResearchIndicators": "Mga pattern sa mga mensaheng spam",
+  "smsResearchEligible": "May tekstong nasuri sa {count} na mensaheng spam noong {year}. Maaaring tumugma ang isang mensahe sa higit sa isang pattern.",
+  "smsResearchNoText": "Walang tekstong maaaring suriin mula sa mga mensaheng spam sa taong ito.",
+  "smsResearchReward": "Gantimpala, gaya ng “Nanalo ka ng premyo”",
+  "smsResearchUrgency": "Pagmamadali, gaya ng “Kumilos agad”",
+  "smsResearchAccountSecurity": "Seguridad ng account, gaya ng “I-verify ang iyong account”",
+  "smsResearchClickPrompt": "Pagpapapindot, gaya ng “Pindutin ang link na ito”",
+  "smsResearchLimits": "Pinagmulan: PH Spam Marketing SMS w/ timestamps. Saklaw ng koleksiyon ang {firstMonth} hanggang {lastMonth}. Label ng dataset ang spam. Para lamang sa koleksiyong ito ang mga bilang, at batay sa mga tuntunin ang pagtukoy sa mga pattern."
 }

@@ -672,4 +672,52 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get learnCheckButton => 'Check a message';
+
+  @override
+  String get smsResearchTitle => 'SMS research insights';
+
+  @override
+  String get smsResearchTeaser =>
+      'Explore patterns in a historical collection of Philippine SMS.';
+
+  @override
+  String smsResearchTotals(String records, String spam) {
+    return '$records messages, $spam labeled spam';
+  }
+
+  @override
+  String get smsResearchYear => 'Year';
+
+  @override
+  String get smsResearchMonthly => 'Messages labeled spam by month';
+
+  @override
+  String get smsResearchIndicators => 'Patterns in spam messages';
+
+  @override
+  String smsResearchEligible(String count, String year) {
+    return 'Text was available for analysis in $count spam messages in $year. A message can match more than one pattern.';
+  }
+
+  @override
+  String get smsResearchNoText =>
+      'No spam message text was available for analysis in this year.';
+
+  @override
+  String get smsResearchReward => 'Reward language, such as “You won a prize”';
+
+  @override
+  String get smsResearchUrgency => 'Urgency, such as “Act now”';
+
+  @override
+  String get smsResearchAccountSecurity =>
+      'Account security, such as “Verify your account”';
+
+  @override
+  String get smsResearchClickPrompt => 'Click prompts, such as “Tap this link”';
+
+  @override
+  String smsResearchLimits(String firstMonth, String lastMonth) {
+    return 'Source: PH Spam Marketing SMS w/ timestamps. The collection runs from $firstMonth to $lastMonth. Spam is the dataset’s label. These counts describe this collection only, and the text patterns are based on rules.';
+  }
 }

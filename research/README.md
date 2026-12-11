@@ -38,6 +38,10 @@ See [API_IMPLEMENTATION.md](./API_IMPLEMENTATION.md) for the data flow, response
 - `api.py`: FastAPI endpoints backed by the engineered feature dataset.
 - `presentation/`: notes for the separately distributed defense deck.
 
+## Update the Flutter insights
+
+From the fork root, run `python3 research/analysis/export_app_insights.py` after regenerating the engineered data. Commit the updated `lib/features/learn/sms_research_data.dart` so the app can display the monthly counts and selected text indicators offline. The export contains counts only.
+
 ## Tests
 
 From `research/`, with the virtual environment active:

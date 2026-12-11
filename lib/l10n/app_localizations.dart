@@ -1057,6 +1057,84 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Check a message'**
   String get learnCheckButton;
+
+  /// No description provided for @smsResearchTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'SMS research insights'**
+  String get smsResearchTitle;
+
+  /// No description provided for @smsResearchTeaser.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore patterns in a historical collection of Philippine SMS.'**
+  String get smsResearchTeaser;
+
+  /// No description provided for @smsResearchTotals.
+  ///
+  /// In en, this message translates to:
+  /// **'{records} messages, {spam} labeled spam'**
+  String smsResearchTotals(String records, String spam);
+
+  /// No description provided for @smsResearchYear.
+  ///
+  /// In en, this message translates to:
+  /// **'Year'**
+  String get smsResearchYear;
+
+  /// No description provided for @smsResearchMonthly.
+  ///
+  /// In en, this message translates to:
+  /// **'Messages labeled spam by month'**
+  String get smsResearchMonthly;
+
+  /// No description provided for @smsResearchIndicators.
+  ///
+  /// In en, this message translates to:
+  /// **'Patterns in spam messages'**
+  String get smsResearchIndicators;
+
+  /// No description provided for @smsResearchEligible.
+  ///
+  /// In en, this message translates to:
+  /// **'Text was available for analysis in {count} spam messages in {year}. A message can match more than one pattern.'**
+  String smsResearchEligible(String count, String year);
+
+  /// No description provided for @smsResearchNoText.
+  ///
+  /// In en, this message translates to:
+  /// **'No spam message text was available for analysis in this year.'**
+  String get smsResearchNoText;
+
+  /// No description provided for @smsResearchReward.
+  ///
+  /// In en, this message translates to:
+  /// **'Reward language, such as “You won a prize”'**
+  String get smsResearchReward;
+
+  /// No description provided for @smsResearchUrgency.
+  ///
+  /// In en, this message translates to:
+  /// **'Urgency, such as “Act now”'**
+  String get smsResearchUrgency;
+
+  /// No description provided for @smsResearchAccountSecurity.
+  ///
+  /// In en, this message translates to:
+  /// **'Account security, such as “Verify your account”'**
+  String get smsResearchAccountSecurity;
+
+  /// No description provided for @smsResearchClickPrompt.
+  ///
+  /// In en, this message translates to:
+  /// **'Click prompts, such as “Tap this link”'**
+  String get smsResearchClickPrompt;
+
+  /// No description provided for @smsResearchLimits.
+  ///
+  /// In en, this message translates to:
+  /// **'Source: PH Spam Marketing SMS w/ timestamps. The collection runs from {firstMonth} to {lastMonth}. Spam is the dataset’s label. These counts describe this collection only, and the text patterns are based on rules.'**
+  String smsResearchLimits(String firstMonth, String lastMonth);
 }
 
 class _AppLocalizationsDelegate

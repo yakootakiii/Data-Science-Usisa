@@ -46,6 +46,8 @@ No API keys are needed. The app uses the hosted gateway at https://usisa-gateway
 
 ## SMS research report
 
+In the app, open **Learn → SMS research insights** for offline monthly spam counts and examples of message patterns.
+
 The [data science project](research/README.md) contains the dataset evaluation, preprocessing scripts, exploratory analysis, and an interactive report on historical Philippine SMS patterns. Run the report and its read-only API locally from the fork root:
 
 ```sh

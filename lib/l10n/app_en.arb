@@ -181,5 +181,39 @@
   "learnCalloutBody": "A short pause can protect you and the people you love.",
   "learnCheckButton": "Check a message",
   "@learnTopicHeadline": {"description":"Short headline on a Learn topic card and page.","placeholders":{"topic":{"type":"String"}}},
-  "@learnTopicTeaser": {"description":"One-line summary under a Learn topic headline.","placeholders":{"topic":{"type":"String"}}}
+  "@learnTopicTeaser": {"description":"One-line summary under a Learn topic headline.","placeholders":{"topic":{"type":"String"}}},
+  "smsResearchTitle": "SMS research insights",
+  "smsResearchTeaser": "Explore patterns in a historical collection of Philippine SMS.",
+  "smsResearchTotals": "{records} messages, {spam} labeled spam",
+  "smsResearchYear": "Year",
+  "smsResearchMonthly": "Messages labeled spam by month",
+  "smsResearchIndicators": "Patterns in spam messages",
+  "smsResearchEligible": "Text was available for analysis in {count} spam messages in {year}. A message can match more than one pattern.",
+  "smsResearchNoText": "No spam message text was available for analysis in this year.",
+  "smsResearchReward": "Reward language, such as “You won a prize”",
+  "smsResearchUrgency": "Urgency, such as “Act now”",
+  "smsResearchAccountSecurity": "Account security, such as “Verify your account”",
+  "smsResearchClickPrompt": "Click prompts, such as “Tap this link”",
+  "smsResearchLimits": "Source: PH Spam Marketing SMS w/ timestamps. The collection runs from {firstMonth} to {lastMonth}. Spam is the dataset’s label. These counts describe this collection only, and the text patterns are based on rules.",
+  "@smsResearchTotals": {
+    "placeholders": {
+      "records": {
+        "type": "String"
+      },
+      "spam": {
+        "type": "String"
+      }
+    }
+  },
+  "@smsResearchEligible": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "@smsResearchLimits": {"placeholders": {"firstMonth": {"type": "String"}, "lastMonth": {"type": "String"}}}
 }

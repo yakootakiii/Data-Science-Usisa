@@ -678,4 +678,54 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get learnCheckButton => 'Suriin ang isang mensahe';
+
+  @override
+  String get smsResearchTitle => 'Mga natuklasan sa pag-aaral ng SMS';
+
+  @override
+  String get smsResearchTeaser =>
+      'Tingnan ang mga pattern sa koleksiyon ng mga SMS sa Pilipinas.';
+
+  @override
+  String smsResearchTotals(String records, String spam) {
+    return '$records na mensahe, $spam ang may label na spam';
+  }
+
+  @override
+  String get smsResearchYear => 'Taon';
+
+  @override
+  String get smsResearchMonthly =>
+      'Mga mensaheng may label na spam bawat buwan';
+
+  @override
+  String get smsResearchIndicators => 'Mga pattern sa mga mensaheng spam';
+
+  @override
+  String smsResearchEligible(String count, String year) {
+    return 'May tekstong nasuri sa $count na mensaheng spam noong $year. Maaaring tumugma ang isang mensahe sa higit sa isang pattern.';
+  }
+
+  @override
+  String get smsResearchNoText =>
+      'Walang tekstong maaaring suriin mula sa mga mensaheng spam sa taong ito.';
+
+  @override
+  String get smsResearchReward => 'Gantimpala, gaya ng “Nanalo ka ng premyo”';
+
+  @override
+  String get smsResearchUrgency => 'Pagmamadali, gaya ng “Kumilos agad”';
+
+  @override
+  String get smsResearchAccountSecurity =>
+      'Seguridad ng account, gaya ng “I-verify ang iyong account”';
+
+  @override
+  String get smsResearchClickPrompt =>
+      'Pagpapapindot, gaya ng “Pindutin ang link na ito”';
+
+  @override
+  String smsResearchLimits(String firstMonth, String lastMonth) {
+    return 'Pinagmulan: PH Spam Marketing SMS w/ timestamps. Saklaw ng koleksiyon ang $firstMonth hanggang $lastMonth. Label ng dataset ang spam. Para lamang sa koleksiyong ito ang mga bilang, at batay sa mga tuntunin ang pagtukoy sa mga pattern.';
+  }
 }
