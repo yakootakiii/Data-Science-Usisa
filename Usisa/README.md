@@ -38,7 +38,7 @@ Start an emulator or connect a phone, then:
 
 ```sh
 git clone https://github.com/yakootakiii/Data-Science-Usisa.git
-cd Data-Science-Usisa
+cd Data-Science-Usisa/Usisa
 flutter run
 ```
 
@@ -48,7 +48,7 @@ No API keys are needed. The app uses the hosted gateway at https://usisa-gateway
 
 In the app, open **Learn → SMS research insights** for offline monthly spam counts and examples of message patterns.
 
-The [data science project](research/README.md) contains the dataset evaluation, preprocessing scripts, exploratory analysis, and an interactive report on historical Philippine SMS patterns. Run the report and its read-only API locally from the fork root:
+The [data science project](research/README.md) contains the dataset evaluation, preprocessing scripts, exploratory analysis, and an interactive report on historical Philippine SMS patterns. Run the report and its read-only API locally from the project folder:
 
 ```sh
 cd research
@@ -58,7 +58,7 @@ python -m pip install -r requirements.txt
 python -m uvicorn api:app --reload
 ```
 
-Open [the research report](http://127.0.0.1:8000) or [the API documentation](http://127.0.0.1:8000/docs). The research service is a separate local process from the Flutter app and its Node.js gateway.
+Open [the research report](http://127.0.0.1:8000) or [the API documentation](http://127.0.0.1:8000/docs). The [report screenshot and code snippets](research/report/README.md#where-the-research-data-appears) show how the web explorer calls the research API and how Flutter uses the offline data export.
 
 ## Configuration
 
