@@ -37,12 +37,26 @@ Verdicts are heuristic. They never guarantee that content is safe or malicious.
 Start an emulator or connect a phone, then:
 
 ```sh
-git clone https://github.com/heliokii/Usisa.git
-cd Usisa
+git clone https://github.com/yakootakiii/Data-Science-Usisa.git
+cd Data-Science-Usisa
 flutter run
 ```
 
 No API keys are needed. The app uses the hosted gateway at https://usisa-gateway.onrender.com for online checks. Its first request after a quiet spell can take up to a minute.
+
+## SMS research report
+
+The [data science project](research/README.md) contains the dataset evaluation, preprocessing scripts, exploratory analysis, and an interactive report on historical Philippine SMS patterns. Run the report and its read-only API locally from the fork root:
+
+```sh
+cd research
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m uvicorn api:app --reload
+```
+
+Open [the research report](http://127.0.0.1:8000) or [the API documentation](http://127.0.0.1:8000/docs). The research service is a separate local process from the Flutter app and its Node.js gateway.
 
 ## Configuration
 
